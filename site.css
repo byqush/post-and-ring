@@ -103,7 +103,7 @@ figcaption{margin-top:14px;font-size:.95rem;color:var(--muted)}
 .end .btn.line{background:transparent;color:#fff;border-color:#fff}
 .end .btn.line:hover{background:#fff;color:var(--ink)}
 .end a:not(.btn){color:#fff}
-footer{padding:28px 0 40px;color:var(--muted)}
+footer{padding:28px 0 84px;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:center}
 footer a{display:inline-flex;min-height:44px;align-items:center}
 .doc{max-width:720px}
